@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Course Registration</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🏛️</div>
+            <h1>Course Registration</h1>
+            <p>ST JOSEPH ENGINEERING COLLEGE</p>
+        </header>
+
+        <form id="registrationForm" class="registration-form">
+            <div class="section-title">Student Information</div>
+            
+            <div class="form-group">
+                <label for="studentName">Student Name</label>
+                <input type="text" id="studentName" name="studentName" required placeholder="Jane Doe">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="studentId">Student ID</label>
+                    <input type="text" id="studentId" name="studentId" required placeholder="4SO23CS111">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+91 9876543210">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">University Email</label>
+                <input type="email" id="email" name="email" required placeholder="jane.doe@university.edu">
+            </div>
+
+            <div class="section-title">Course Selection</div>
+
+            <div class="form-group">
+                <label for="semester">Semester</label>
+                <select id="semester" name="semester" required>
+                    <option value="" disabled selected>Select a semester...</option>
+                    <option value="Sem 1">Sem 1</option>
+                    <option value="Sem 2">Sem 2</option>
+                    <option value="Sem 3">Sem 3</option>
+                    <option value="Sem 4">Sem 4</option>
+                    <option value="Sem 5">Sem 5</option>
+                    <option value="Sem 6">Sem 6</option>
+                    <option value="Sem 7">Sem 7</option>
+                    <option value="Sem 8">Sem 8</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Select Courses (Choose 1 or more)</label>
+                <div class="checkbox-grid" id="courseList">
+                    <!-- Courses loaded dynamically via JavaScript -->
+                </div>
+            </div>
+
+            <button type="submit" id="submitBtn">
+                <span class="btn-text">Submit Registration</span>
+                <div class="spinner hidden"></div>
+            </button>
+        </form>
+
+        <div id="notification" class="notification hidden">
+            <p id="notificationMessage"></p>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
